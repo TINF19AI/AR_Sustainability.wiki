@@ -1,1 +1,2 @@
-Welcome to the AR_Sustainability wiki!
+# Sustainability@DHBW AR Application wiki
+
