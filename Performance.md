@@ -10,7 +10,10 @@ runtime.
 
 We have implemented our occlusion culling manually by deactivating the cup
 GameObjects that are in the middle of the box. As they can't be seen from the
-outside, they can be hidden by setting `SetActive(false)`.
+outside, they can be hidden by setting `SetActive(false)`. An example can be
+seen in this image:
+
+[[assets/hide_cups.png]]
 
 [Unity Documentation: Occlusion culling](https://docs.unity3d.com/Manual/OcclusionCulling.html)
 
